@@ -112,18 +112,6 @@ This extension is intended for **personal use only**.
 
 ---
 
-## Contributing
-
-Pull requests are welcome. For major changes, open an issue first.
-
-```bash
-git clone https://github.com/your-username/yt-ad-skipper.git
-cd yt-ad-skipper
-# Make your changes, then load the folder in chrome://extensions/
-```
-
----
-
 ## License
 
 [MIT](LICENSE)
